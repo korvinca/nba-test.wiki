@@ -1,7 +1,6 @@
-NBA stats search
+####NBA stats search
 
-
-Overview
+## Overview
 
 This application should be an interactive command line utility. You can write your utility in
 whatever language you prefer. The csv given is the statistics that happened on a particular day.
@@ -10,14 +9,15 @@ Though we don’t specify a particular style, please use your best judgement. If
 questions, please feel free to ask.
 
 
-Requirements
-You will be given a csv that you must load at run time. The csv should be accepted as an
+## Requirements
+
+
+# You will be given a csv that you must load at run time. The csv should be accepted as an
 argument.
 
 
 Ex. ./test -f nba.csv
 Your script must now give options for a user to choose from the following.
-
 
 #Note: Feel free to organize and implement these options however you think works best.
 #Note2: ‘***STATS***’ shouldn’t do anything
