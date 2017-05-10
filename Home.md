@@ -80,13 +80,13 @@ Input from user:
 <FGA> <A> <ST>”
 
 
-If user chooses: “Team”
+### If user chooses: “Team”
 
 Input from user: <team name>
 
 Output: List of users who are on the team
 
-If user chooses: “FT” # or any one of the stats (FT, Min, BL, 3P, Tot, FG, 3PA, DR, OR, TO,
+### If user chooses: “FT” # or any one of the stats (FT, Min, BL, 3P, Tot, FG, 3PA, DR, OR, TO,
 PF. PTS, FGA, A, ST)
 
 Input from user: Max || Min || Avg || Median
